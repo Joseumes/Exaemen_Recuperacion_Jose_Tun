@@ -1,0 +1,28 @@
+{
+  "name": "exaemen_recuperacion_jose_tun",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Joseumes/Exaemen_Recuperacion_Jose_Tun.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Joseumes/Exaemen_Recuperacion_Jose_Tun/issues"
+  },
+  "homepage": "https://github.com/Joseumes/Exaemen_Recuperacion_Jose_Tun#readme",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "joi": "^18.0.1",
+    "mongodb": "^6.19.0",
+    "nodemon": "^3.1.10"
+  }
+}
